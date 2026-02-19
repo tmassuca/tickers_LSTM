@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Modelo (artefatos grandes - use Git LFS ou armazene externamente)
+model/lstm_final.keras
+model/lstm_best.keras
+model/scaler_close.pkl
+model/scaler_volume.pkl
+
+# Dados
+results/raw_data.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker/.env
